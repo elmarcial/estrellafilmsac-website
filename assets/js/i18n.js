@@ -85,8 +85,6 @@
       "inq.location": "Location",
       "inq.location.v": "Atlantic City & South Jersey",
       "inq.follow": "Follow",
-      "ph.phone": "[Add Phone / WhatsApp]",
-      "ph.email": "[Add Email]",
 
       "form.name": "Name",
       "form.email": "Email",
@@ -109,7 +107,7 @@
       "form.err.name": "Please enter your name.",
       "form.err.email": "Please enter a valid email address.",
       "form.err.type": "Please select an event type.",
-      "form.success": "Thank you! Your inquiry has been prepared. This form is not yet connected to an inbox — please reach us on Instagram or Facebook in the meantime.",
+      "form.success": "Thank you! Your email app should open with this inquiry. If it does not, please email estrellatv6@gmail.com or call / WhatsApp (609) 576-1849.",
 
       "cta.title": "Let’s Create Something Timeless",
       "cta.text": "Reserve your date for photo, film or live streaming coverage.",
@@ -236,8 +234,6 @@
       "inq.location": "Ubicación",
       "inq.location.v": "Atlantic City y South Jersey",
       "inq.follow": "Síguenos",
-      "ph.phone": "[Agregar teléfono / WhatsApp]",
-      "ph.email": "[Agregar correo]",
 
       "form.name": "Nombre",
       "form.email": "Correo electrónico",
@@ -260,7 +256,7 @@
       "form.err.name": "Por favor escribe tu nombre.",
       "form.err.email": "Por favor escribe un correo electrónico válido.",
       "form.err.type": "Por favor selecciona un tipo de evento.",
-      "form.success": "¡Gracias! Tu consulta está lista. Este formulario aún no está conectado a un buzón; mientras tanto, escríbenos por Instagram o Facebook.",
+      "form.success": "¡Gracias! Tu aplicación de correo debería abrirse con esta consulta. Si no se abre, escribe a estrellatv6@gmail.com o llama / WhatsApp al (609) 576-1849.",
 
       "cta.title": "Creemos Algo Atemporal",
       "cta.text": "Reserva tu fecha para cobertura de foto, cine o transmisión en vivo.",
