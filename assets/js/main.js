@@ -194,9 +194,22 @@
       e.preventDefault();
       if (form.elements.company && form.elements.company.value) return; // honeypot
       if (!validate()) { status.classList.remove("is-visible"); return; }
+      var typeField = form.elements.event_type;
+      var typeLabel = typeField.options[typeField.selectedIndex] ? typeField.options[typeField.selectedIndex].text : typeField.value;
+      var lines = [
+        "Name: " + form.elements.name.value.trim(),
+        "Email: " + form.elements.email.value.trim(),
+        "Phone / WhatsApp: " + (form.elements.phone.value.trim() || "—"),
+        "Event type: " + typeLabel,
+        "Event date: " + (form.elements.event_date.value || "—"),
+        "Location: " + (form.elements.location.value.trim() || "—"),
+        "Vision / Notes: " + (form.elements.notes.value.trim() || "—")
+      ];
+      var mailto = "mailto:estrellatv6@gmail.com?subject=" + encodeURIComponent("Inquiry from " + form.elements.name.value.trim()) + "&body=" + encodeURIComponent(lines.join("\n"));
       status.textContent = T("form.success");
       status.classList.add("is-visible");
       status.focus({ preventScroll: true });
+      window.location.href = mailto;
     });
     document.addEventListener("languagechange:efac", function () {
       if (status.classList.contains("is-visible")) status.textContent = T("form.success");

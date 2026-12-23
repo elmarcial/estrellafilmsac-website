@@ -247,7 +247,8 @@ p{margin:0 0 1.1em}
 .contact-list li{display:flex;flex-direction:column;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
 .contact-list .label{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
 .contact-list .value{color:rgba(255,255,255,.9)}
-.contact-list .placeholder,.placeholder{color:var(--muted);font-style:italic}
+.contact-list .value a{color:rgba(255,255,255,.9);transition:color .25s}
+.contact-list .value a:hover,.contact-list .value a:focus-visible{color:var(--gold)}
 .social-links{display:flex;gap:14px;margin-top:30px}
 .social-links a{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--line);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;transition:border-color .3s,color .3s}
 .social-links a:hover{border-color:#fff}
@@ -295,7 +296,7 @@ p{margin:0 0 1.1em}
 .footer-col h4{font-family:var(--sans);font-weight:500;font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
 .footer-col li{margin-bottom:11px}
 .footer-col a,.footer-col span{color:rgba(255,255,255,.8);font-size:.95rem;transition:color .25s}
-.footer-col a:hover{color:#fff}
+.footer-col a:hover,.footer-col a:focus-visible{color:#fff}
 .footer-bottom{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.82rem;letter-spacing:.08em}
 
 /* ---------- 404 ---------- */
